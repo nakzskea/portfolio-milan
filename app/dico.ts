@@ -138,6 +138,21 @@ export const dico = {
         lien: "https://dmum-falc.fr",
       },
       {
+        nom: "HissatsuDle",
+        visuel: "hissatsudle.png",
+        contexte: "Projet personnel · 2026",
+        resume:
+          "Un jeu de devinettes quotidien sur les techniques spéciales d'Inazuma Eleven : chaque essai compare dix critères et indique lesquels sont justes. Cinq modes de jeu, dont une grille 3×3 à compléter.",
+        role: [
+          "Constitution de la base de 879 techniques : scraping de trois sources, recoupement et corrections à la main",
+          "Logique de jeu : comparaison des essais, tirage quotidien identique pour tous, indices progressifs",
+          "Génération hors ligne de 1398 grilles valides, classées par difficulté",
+          "Interface trilingue, responsive et installable sur mobile",
+        ],
+        stack: ["Next.js", "TypeScript", "React", "Python", "Vercel"],
+        lien: "https://hissatsudle.fr",
+      },
+      {
         nom: "Prochains passages métro & tram",
         visuel: "metro-idf-biv.png",
         contexte: "Projet personnel · 2026",
@@ -323,6 +338,21 @@ export const dico = {
         ],
         stack: ["HTML", "CSS", "JavaScript", "PHP"],
         lien: "https://dmum-falc.fr",
+      },
+      {
+        nom: "HissatsuDle",
+        visuel: "hissatsudle.png",
+        contexte: "Personal project · 2026",
+        resume:
+          "A daily guessing game about Inazuma Eleven's special moves: every guess compares ten criteria and shows which ones match. Five game modes, including a 3×3 grid puzzle.",
+        role: [
+          "Building the 879-technique dataset: scraping three sources, cross-checking and manual fixes",
+          "Game logic: guess comparison, one daily draw shared by all players, progressive hints",
+          "Offline generation of 1,398 valid grids, sorted by difficulty",
+          "Trilingual, responsive interface, installable as a mobile app",
+        ],
+        stack: ["Next.js", "TypeScript", "React", "Python", "Vercel"],
+        lien: "https://hissatsudle.fr",
       },
       {
         nom: "Paris metro & tram departures",
