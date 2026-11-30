@@ -142,7 +142,7 @@ export const dico = {
         visuel: "hissatsudle.png",
         contexte: "Projet personnel · 2026",
         resume:
-          "Un jeu de devinettes quotidien sur les techniques spéciales d'Inazuma Eleven : chaque essai compare dix critères et indique lesquels sont justes. Cinq modes de jeu, dont une grille 3×3 à compléter.",
+          "Un jeu de devinettes quotidien sur les techniques spéciales d'Inazuma Eleven : chaque essai compare dix critères et indique lesquels sont justes. Quatre modes de jeu, dont une grille 3×3 à compléter.",
         role: [
           "Constitution de la base de 879 techniques : scraping de trois sources, recoupement et corrections à la main",
           "Logique de jeu : comparaison des essais, tirage quotidien identique pour tous, indices progressifs",
@@ -344,7 +344,7 @@ export const dico = {
         visuel: "hissatsudle.png",
         contexte: "Personal project · 2026",
         resume:
-          "A daily guessing game about Inazuma Eleven's special moves: every guess compares ten criteria and shows which ones match. Five game modes, including a 3×3 grid puzzle.",
+          "A daily guessing game about Inazuma Eleven's special moves: every guess compares ten criteria and shows which ones match. Four game modes, including a 3×3 grid puzzle.",
         role: [
           "Building the 879-technique dataset: scraping three sources, cross-checking and manual fixes",
           "Game logic: guess comparison, one daily draw shared by all players, progressive hints",
