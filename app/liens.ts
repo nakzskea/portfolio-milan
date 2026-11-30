@@ -2,6 +2,6 @@
 export const MOI = {
   nom: "Milan Remy",
   email: "mremy.dev@gmail.com",
-  linkedin: "https://www.linkedin.com/in/milan-remy-3458a6295/",
+  linkedin: "https://www.linkedin.com/in/milan-remy-dev/",
   github: "https://github.com/nakzskea",
 };
